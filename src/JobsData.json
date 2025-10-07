@@ -1,0 +1,44 @@
+{
+  "JobsData": [
+    {
+      "id": 1,
+      "type": "Full Time",
+      "title": "Frontend Developer",
+      "description": "Work with React and Tailwind to build modern web apps for our clients.",
+      "salary": "$60,000 - $80,000",
+      "location": "Remote"
+    },
+    {
+      "id": 2,
+      "type": "Part Time",
+      "title": "Backend Developer",
+      "description": "Join our backend team working with Node.js and Express APIs.",
+      "salary": "$30/hr",
+      "location": "Accra, Ghana"
+    },
+    {
+      "id": 3,
+      "type": "Contract",
+      "title": "UI/UX Designer",
+      "description": "Design clean and user-friendly interfaces for web and mobile apps.",
+      "salary": "$40/hr",
+      "location": "Remote"
+    },
+    {
+      "id": 4,
+      "type": "Full Time",
+      "title": "UI/UX Designer",
+      "description": "Design clean and user-friendly interfaces for web and mobile apps.",
+      "salary": "$45/hr",
+      "location": "Koforidua, Ghana"
+    },
+    {
+      "id": 5,
+      "type": "Part Time",
+      "title": "Database Administrator",
+      "description": "Create and manage databases for efficient data handling.",
+      "salary": "$50/hr",
+      "location": "Kumasi, Ghana"
+    }
+  ]
+}
